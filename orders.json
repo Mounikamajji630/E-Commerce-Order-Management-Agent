@@ -1,0 +1,38 @@
+{
+    "1001": {
+        "customer": "Rahul",
+        "product": "HP Laptop",
+        "amount": 55000,
+        "status": "Shipped",
+        "expected_delivery": "2026-11-28",
+        "payment_status": "Paid",
+        "refund_status": "Not Requested"
+    },
+    "1002": {
+        "customer": "Priya",
+        "product": "Samsung Mobile",
+        "amount": 25000,
+        "status": "Cancelled",
+        "expected_delivery": null,
+        "payment_status": "Paid",
+        "refund_status": "Refund Pending"
+    },
+    "1003": {
+        "customer": "Arjun",
+        "product": "Wireless Headphones",
+        "amount": 3000,
+        "status": "Delivered",
+        "expected_delivery": "2026-11-25",
+        "payment_status": "Paid",
+        "refund_status": "Requested"
+    },
+    "1004": {
+        "customer": "Sneha",
+        "product": "Smart Watch",
+        "amount": 8000,
+        "status": "Cancelled",
+        "expected_delivery": null,
+        "payment_status": "Refunded",
+        "refund_status": "Completed"
+    }
+}
